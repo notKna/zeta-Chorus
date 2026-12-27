@@ -7,8 +7,9 @@
 ---
 
 ## はじめに（いちばん簡単な使い方）
+導入したい環境で、AIにこのページのリンクを伝えてください。導入の実行を提案してくれるはずです。あなたは、見ているだけ。
 
-非エンジニアの方でもコマンド操作なしで始められるよう、ビルド済みの配布ファイルを [GitHub Releases](https://github.com/notKna/zeta-Chorus/releases/latest) で公開しています。
+また、手動でもコマンド操作なしで始められるよう、ビルド済みの配布ファイルを [GitHub Releases](https://github.com/notKna/zeta-Chorus/releases/latest) で公開しています。
 
 ### 1. とりあえず試す（貼るだけのワンショット軽量版）
 1. [Releases](https://github.com/notKna/zeta-Chorus/releases/latest) から **`zeta-chorus-lite.md`** をダウンロード（または開いて全文コピー）します。
